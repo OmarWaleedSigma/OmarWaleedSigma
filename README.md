@@ -1,31 +1,23 @@
 <!--
-  OMAR WALEED — GITHUB PROFILE [ULTIMATE GAMER EDITION]
-  Theme: Cyber Midnight × RGB Neon × Electric Cyan × Matrix Green
+  OMAR WALEED — GITHUB PROFILE [WORLD-CLASS GAMER EDITION]
+  Theme: Cyber Midnight × Animated RGB Neon × Electric Cyan × Matrix Green
 -->
 
 <div align="center">
 
-<!-- HERO BANNER: ADAPTIVE DARK / LIGHT (ANIMATED VENOM + TWINKLING) -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:05080F,35:0B2922,70:00D9FF,100:7B61FF&text=OMAR%20WALEED&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=60&animation=twinkling"
-  />
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:E6FFF5,45:CCF7EE,100:DDF2FF&text=OMAR%20WALEED&fontSize=56&fontColor=05080F&fontAlignY=38&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=60&animation=twinkling"
-    alt="Omar Waleed — Frontend Developer"
-  />
-</picture>
+<!-- CUSTOM ANIMATED CYBER-HUD HERO BANNER (ZERO-DOWNTIME LOCAL SVG) -->
+<img width="100%" src="./assets/cyber-hud-banner.svg" alt="Omar Waleed — Frontend Developer Cyber HUD Banner"/>
+
+<br/><br/>
 
 <!-- ANIMATED HUD TYPING TERMINAL -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=880&height=55&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=880&height=50&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
   />
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=880&height=55&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=880&height=50&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
     alt="Animated HUD Terminal"
   />
 </picture>
@@ -54,45 +46,46 @@
 
 <br/><br/>
 
-<sub>🎮 <b>Spawn. Build. Debug. Respawn stronger.</b></sub>
-
-<br/><br/>
-
+<!-- QUICK-JUMP GAME MENU -->
 <sub>
-  <a href="#01--player_profilejson"><b>[ 01. PROFILE ]</b></a> &nbsp;•&nbsp;
+  <a href="#01--player_profile"><b>[ 01. PROFILE ]</b></a> &nbsp;•&nbsp;
   <a href="#02--equipped_loadout"><b>[ 02. LOADOUT ]</b></a> &nbsp;•&nbsp;
   <a href="#03--battle_stats--telemetry"><b>[ 03. TELEMETRY ]</b></a> &nbsp;•&nbsp;
-  <a href="#04--arcade_boss_arena"><b>[ 04. ARCADE ARENA ]</b></a> &nbsp;•&nbsp;
+  <a href="#04--arcade_boss_arena"><b>[ 04. 4-GAME ARCADE ]</b></a> &nbsp;•&nbsp;
   <a href="#05--skill_tree--daily_loot"><b>[ 05. SKILL TREE ]</b></a> &nbsp;•&nbsp;
   <a href="#06--join_party"><b>[ 06. JOIN PARTY ]</b></a>
 </sub>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5A0,50:00D9FF,100:FF0080" alt="RGB Divider"/>
+<br/>
 
-## `01` // `PLAYER_PROFILE.json`
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
-```json
-{
-  "player": "Omar Waleed",
-  "handle": "OmarWaleedSigma",
-  "class": "Frontend Developer",
-  "server": "Web / Browser",
-  "primaryWeapons": ["HTML5", "CSS3", "JavaScript", "React"],
-  "currentQuest": "Building polished, responsive, real-world web apps",
-  "mindset": "Every bug is just a mini-boss before the next level up"
-}
-```
+## `01` // `PLAYER_PROFILE`
 
-- 🕹️ **Main Campaign:** Transforming ideas into clean, responsive, and interactive web interfaces.
-- ⚛️ **Skill Tree Focus:** Mastering React components, state management, and reusable UI architecture.
-- 🎨 **Visual Polish:** Crafting smooth layouts, crisp dark/light aesthetics, and intuitive UX.
-- 🧠 **Boss Fights:** Sharpening JavaScript logic, API integration, and clean code structure.
+<div align="center">
+  <img width="100%" src="./assets/boot-terminal.svg" alt="Player Profile Terminal"/>
+</div>
 
-> *"The best way to level up as a developer is to ship something real, inspect what broke, and rebuild it better."*
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7B61FF,100:00D9FF" alt="RGB Divider"/>
+<details>
+  <summary><b>🕹️ Expand Campaign Lore & Playstyle</b></summary>
+
+  <br/>
+
+  - 🕹️ **Main Campaign:** Transforming ideas into clean, responsive, and interactive web interfaces.
+  - ⚛️ **Skill Tree Focus:** Mastering React components, state management, and reusable UI architecture.
+  - 🎨 **Visual Polish:** Crafting smooth layouts, crisp dark/light aesthetics, and intuitive UX.
+  - 🧠 **Boss Fights:** Sharpening JavaScript logic, API integration, and clean code structure.
+
+  > *"The best way to level up as a developer is to ship something real, inspect what broke, and rebuild it better."*
+</details>
+
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `02` // `EQUIPPED_LOADOUT`
 
@@ -118,7 +111,9 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:00F5A0,100:FFD700" alt="RGB Divider"/>
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `03` // `BATTLE_STATS & TELEMETRY`
 
@@ -181,7 +176,9 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5A0,50:FFD700,100:FF0080" alt="RGB Divider"/>
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `04` // `ARCADE_BOSS_ARENA`
 
@@ -191,11 +188,11 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2400&pause=700&color=00F5A0&center=true&vCenter=true&width=750&height=42&lines=INSERT+COIN+TO+WATCH+CONTRIBUTION+GAMES...;STAGE+1%3A+CONTRIBUTION+SNAKE+BOSS;STAGE+2%3A+PAC-MAN+ARCADE+GRID!"
+    srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+4-GAME+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+STAGE+2%3A+PAC-MAN;STAGE+3%3A+BREAKOUT+%7C+STAGE+4%3A+TETRIS!"
   />
   <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2400&pause=700&color=007A55&center=true&vCenter=true&width=750&height=42&lines=INSERT+COIN+TO+WATCH+CONTRIBUTION+GAMES...;STAGE+1%3A+CONTRIBUTION+SNAKE+BOSS;STAGE+2%3A+PAC-MAN+ARCADE+GRID!"
-    alt="Arcade Boss Arena"
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+4-GAME+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+STAGE+2%3A+PAC-MAN;STAGE+3%3A+BREAKOUT+%7C+STAGE+4%3A+TETRIS!"
+    alt="4-Game Contribution Arcade"
   />
 </picture>
 
@@ -229,22 +226,58 @@
   />
 </picture>
 
+<br/><br/>
+
+<details>
+  <summary><b>🎮 Unlock Bonus Stages: Stage 3 (Breakout) &amp; Stage 4 (Tetris)</b></summary>
+
+  <br/>
+
+  ### 🧱 Stage 3: Breakout Contribution Arcade
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph.svg"
+      alt="Breakout contribution graph animation"
+      width="100%"
+    />
+  </picture>
+
+  <br/><br/>
+
+  ### 🟦 Stage 4: Tetris Contribution Arcade
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/tetris-contribution-graph-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/tetris-contribution-graph.svg"
+      alt="Tetris contribution graph animation"
+      width="100%"
+    />
+  </picture>
+</details>
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFD700,50:FF0080,100:7B61FF" alt="RGB Divider"/>
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `05` // `SKILL_TREE & DAILY_LOOT`
 
 <div align="center">
 
-| Skill | Focus Area | XP Bar | Status |
-| :--- | :--- | :--- | :--- |
-| ⚛️ **React** | Components, hooks, state & reusable UI | `████████░░` | **Leveling Up** |
-| 🧠 **JavaScript** | Async logic, APIs & problem-solving | `████████░░` | **Grinding XP** |
-| 🎨 **UI / UX** | Responsive layouts & micro-interactions | `█████████░` | **Polishing** |
-| 🧱 **Architecture** | Clean, scalable project structure | `███████░░░` | **In Progress** |
+<!-- CUSTOM ANIMATED RPG SKILL TREE XP BARS (ZERO-DOWNTIME LOCAL SVG) -->
+<img width="100%" src="./assets/xp-skill-bars.svg" alt="Animated RPG Skill Tree XP Bars"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/OmarWaleedSigma?tab=repositories">
   <img src="https://img.shields.io/badge/ENTER%20THE%20ARMORY-EXPLORE%20ALL%20REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=05080F" alt="Explore All Repositories"/>
@@ -252,17 +285,23 @@
 
 <br/><br/>
 
-### 🎲 Random Dev Quote & Terminal Joke
+<details>
+  <summary><b>🎲 Open Daily Loot Chest (Random Dev Quote &amp; Joke)</b></summary>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+  <br/>
 
-<br/><br/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
 
-<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="Dev Joke"/>
+  <br/><br/>
+
+  <img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="Dev Joke"/>
+</details>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7B61FF,50:00D9FF,100:00F5A0" alt="RGB Divider"/>
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `06` // `JOIN_PARTY`
 

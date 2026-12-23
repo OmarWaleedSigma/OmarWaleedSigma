@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="920" height="265" role="img" aria-label="Player Profile Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0A141A"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="50%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#FF0080"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="2" y="2" width="916" height="261" rx="14" fill="url(#termBg)" stroke="#1E313D" stroke-width="2"/>
+  <rect x="2" y="2" width="916" height="4" rx="2" fill="url(#topBar)"/>
+
+  <!-- Header Bar -->
+  <rect x="2" y="6" width="916" height="36" fill="#0B131E"/>
+  <line x1="2" y1="42" x2="918" y2="42" stroke="#1E313D" stroke-width="1"/>
+  <circle cx="26" cy="24" r="6" fill="#FF5F56"/>
+  <circle cx="48" cy="24" r="6" fill="#FFBD2E"/>
+  <circle cx="70" cy="24" r="6" fill="#27C93F"/>
+  <text x="460" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="13" fill="#8B9FB3">omar@github-arena: ~/player_profile.sh</text>
+
+  <!-- Terminal Body -->
+  <g font-family="'JetBrains Mono', 'Consolas', monospace" font-size="14.5">
+    <text x="28" y="76" fill="#00F5A0">$</text>
+    <text x="46" y="76" fill="#FFFFFF" font-weight="700">./player_profile.sh --load OmarWaleedSigma</text>
+
+    <text x="28" y="108" fill="#00D9FF">PLAYER      :</text>
+    <text x="166" y="108" fill="#E6F4F1">Omar Waleed</text>
+
+    <text x="28" y="136" fill="#00D9FF">CLASS       :</text>
+    <text x="166" y="136" fill="#E6F4F1">Frontend Developer</text>
+
+    <text x="28" y="164" fill="#00D9FF">LOADOUT     :</text>
+    <text x="166" y="164" fill="#7CFFB2">HTML5 • CSS3 • JavaScript • React • Git</text>
+
+    <text x="28" y="192" fill="#00D9FF">QUEST       :</text>
+    <text x="166" y="192" fill="#E6F4F1">Crafting clean, responsive, real-world web apps</text>
+
+    <text x="28" y="220" fill="#00D9FF">PHILOSOPHY  :</text>
+    <text x="166" y="220" fill="#FFD166">"Every bug is just a mini-boss before the next level up."</text>
+
+    <text x="28" y="246" fill="#00F5A0">$</text>
+    <text x="46" y="246" fill="#00F5A0">status --ready</text>
+    <rect x="184" y="233" width="9" height="16" fill="#00F5A0">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

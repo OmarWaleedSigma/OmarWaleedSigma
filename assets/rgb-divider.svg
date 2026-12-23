@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10" role="img" aria-label="RGB Divider">
+  <defs>
+    <linearGradient id="strip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0">
+        <animate attributeName="stop-color" values="#00F5A0;#00D9FF;#7B61FF;#FF0080;#FFD700;#00F5A0" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="33%" stop-color="#00D9FF">
+        <animate attributeName="stop-color" values="#00D9FF;#7B61FF;#FF0080;#FFD700;#00F5A0;#00D9FF" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="66%" stop-color="#7B61FF">
+        <animate attributeName="stop-color" values="#7B61FF;#FF0080;#FFD700;#00F5A0;#00D9FF;#7B61FF" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FF0080">
+        <animate attributeName="stop-color" values="#FF0080;#FFD700;#00F5A0;#00D9FF;#7B61FF;#FF0080" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="3" width="1200" height="4" rx="2" fill="url(#strip)" filter="url(#glow)"/>
+</svg>

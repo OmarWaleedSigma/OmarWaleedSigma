@@ -1,4 +1,4 @@
-name: Generate Pac-Man contribution graph
+name: Generate Arcade contribution graphs
 
 on:
   push:
@@ -16,14 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Generate Pac-Man contribution graph SVGs
+      - name: Generate Pac-Man, Breakout, and Tetris contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: OmarWaleedSigma
-          games: "pacman"
+          games: "pacman,breakout,tetris"
           hide_month_labels: "false"
 
-      - name: Publish Pac-Man SVGs to the pacman-output branch
+      - name: Publish Arcade SVGs to the pacman-output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: pacman-output
