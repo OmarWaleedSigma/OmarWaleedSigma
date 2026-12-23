@@ -220,7 +220,59 @@
 <br/><br/>
 
 <!-- YEARLY-SNAKES:START -->
-<p align="center">⏳ Yearly contribution snakes will populate automatically after the next workflow run.</p>
+<details open>
+  <summary><b>📅 2026</b> — 156 contributions</summary>
+
+  <br/>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2026-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2026.svg"
+      alt="OmarWaleedSigma 2026 contribution snake animation"
+      width="100%"
+    />
+  </picture>
+</details>
+
+<details>
+  <summary><b>📅 2025</b> — 12 contributions</summary>
+
+  <br/>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2025-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2025.svg"
+      alt="OmarWaleedSigma 2025 contribution snake animation"
+      width="100%"
+    />
+  </picture>
+</details>
+
+<details>
+  <summary><b>📅 2024</b> — 1 contributions</summary>
+
+  <br/>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2024-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/snake-2024.svg"
+      alt="OmarWaleedSigma 2024 contribution snake animation"
+      width="100%"
+    />
+  </picture>
+</details>
 <!-- YEARLY-SNAKES:END -->
 
 </div>
