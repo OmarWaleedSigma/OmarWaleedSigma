@@ -1,96 +1,221 @@
+<!--
+  OMAR WALEED — GITHUB PROFILE [GAMER EDITION]
+  Theme: Cyber Midnight × RGB Neon × Electric Cyan × Matrix Green
+-->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B1220,50:0F766E,100:0B1220&text=OMAR%20WALEED&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%E2%80%A2%20JAVASCRIPT%20%26%20REACT&descSize=15&descAlignY=60&animation=fadeIn" alt="Omar Waleed — Frontend Developer" />
+<!-- HERO BANNER: ADAPTIVE DARK / LIGHT -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:05080F,35:0B2922,70:00D9FF,100:7B61FF&text=OMAR%20WALEED&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=58&animation=fadeIn"
+  />
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:E6FFF5,45:CCF7EE,100:DDF2FF&text=OMAR%20WALEED&fontSize=56&fontColor=05080F&fontAlignY=36&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=58&animation=fadeIn"
+    alt="Omar Waleed — Frontend Developer"
+  />
+</picture>
+
+<!-- ANIMATED HUD TYPING TERMINAL -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=880&height=55&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=880&height=55&lines=%3E+PLAYER+CONNECTED%3A+OmarWaleedSigma+%5BONLINE%5D;%3E+MAIN+SPEC%3A+HTML5+%2F+CSS3+%2F+JavaScript+%2F+React;%3E+CURRENT+QUEST%3A+Crafting+clean%2C+interactive+web+UIs;%3E+PLAYSTYLE%3A+Build.+Debug.+Optimize.+Repeat."
+    alt="Animated HUD Terminal"
+  />
+</picture>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=720&height=48&lines=Building+clean%2C+responsive+web+experiences;Turning+ideas+into+interactive+interfaces;Learning+by+building+with+JavaScript+%26+React" alt="Building responsive interfaces, interactive experiences, and learning with JavaScript and React" />
-
-<br/>
-
-<a href="https://github.com/OmarWaleedSigma?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"/></a>
-<a href="https://github.com/OmarWaleedSigma?tab=stars"><img src="https://img.shields.io/badge/Starred%20Repos-0B1220?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Explore my starred repositories"/></a>
+<!-- ACTION BAR -->
+<a href="https://github.com/OmarWaleedSigma">
+  <img src="https://img.shields.io/badge/PRESS%20START-GITHUB%20PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="GitHub Profile"/>
+</a>
+<a href="https://github.com/OmarWaleedSigma?tab=repositories">
+  <img src="https://img.shields.io/badge/INVENTORY-REPOSITORIES-0D1117?style=for-the-badge&logo=git&logoColor=00D9FF" alt="Repositories"/>
+</a>
+<a href="https://github.com/OmarWaleedSigma?tab=stars">
+  <img src="https://img.shields.io/badge/LOOT%20CHEST-STARRED-0D1117?style=for-the-badge&logo=githubsponsors&logoColor=FF0080" alt="Starred"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=OmarWaleedSigma&color=00D9FF&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-Frontend%20Development-102A2A?style=flat-square&labelColor=0B1220" alt="Focus: frontend development"/>
-<img src="https://img.shields.io/badge/BUILDING-JavaScript%20%26%20React-102A2A?style=flat-square&labelColor=0B1220" alt="Building with JavaScript and React"/>
-<img src="https://img.shields.io/badge/MINDSET-Learn%20by%20Building-102A2A?style=flat-square&labelColor=0B1220" alt="Learn by building"/>
+<!-- PLAYER HUD PILLS -->
+<img src="https://img.shields.io/badge/CLASS-FRONTEND%20DEV-0A192F?style=flat-square&labelColor=05080F&color=00F5A0" alt="Class: Frontend Dev"/>
+<img src="https://img.shields.io/badge/MAIN-JS%20%2B%20REACT-0A192F?style=flat-square&labelColor=05080F&color=00D9FF" alt="Main: JS + React"/>
+<img src="https://img.shields.io/badge/STATUS-GRINDING%20XP-0A192F?style=flat-square&labelColor=05080F&color=7B61FF" alt="Status: Grinding XP"/>
+<img src="https://img.shields.io/badge/CO--OP-OPEN%20TO%20COLLAB-0A192F?style=flat-square&labelColor=05080F&color=FF0080" alt="Open to Collab"/>
+
+<br/><br/>
+
+<sub>🎮 <b>Spawn. Build. Debug. Respawn stronger.</b></sub>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5A0,50:00D9FF,100:FF0080" alt="RGB Divider"/>
 
-## About
+## `01` // `PLAYER_PROFILE.json`
 
-Hi, I'm **Omar Waleed** — a frontend developer who enjoys turning ideas into clean, responsive, and interactive web experiences.
+```json
+{
+  "player": "Omar Waleed",
+  "handle": "OmarWaleedSigma",
+  "class": "Frontend Developer",
+  "server": "Web / Browser",
+  "primaryWeapons": ["HTML5", "CSS3", "JavaScript", "React"],
+  "currentQuest": "Building polished, responsive, real-world web apps",
+  "mindset": "Every bug is just a mini-boss before the next level up"
+}
+```
 
-I'm growing my skills through hands-on projects, exploring React and modern UI patterns, and improving how I structure and polish the things I build.
+- 🕹️ **Main Campaign:** Transforming ideas into clean, responsive, and interactive web interfaces.
+- ⚛️ **Skill Tree Focus:** Mastering React components, state management, and reusable UI architecture.
+- 🎨 **Visual Polish:** Crafting smooth layouts, crisp dark/light aesthetics, and intuitive UX.
+- 🧠 **Boss Fights:** Sharpening JavaScript logic, API integration, and clean code structure.
 
-## Toolkit
+> *"The best way to level up as a developer is to ship something real, inspect what broke, and rebuild it better."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7B61FF,100:00D9FF" alt="RGB Divider"/>
+
+## `02` // `EQUIPPED_LOADOUT`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Git, GitHub, and VS Code"/>
+### ⚔️ Core Weapons &nbsp;•&nbsp; 🛠️ Support Gear
+
+<br/>
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode&theme=dark" alt="HTML CSS JavaScript React Git GitHub VS Code"/>
+</a>
+
+<br/><br/>
+
+| Slot | Gear | Role in the Arena |
+| :--- | :--- | :--- |
+| **Primary** | `HTML5` & `CSS3` | Semantic structure, responsive grids, and clean styling |
+| **Main Weapon** | `JavaScript` | Core logic, DOM interactivity, and API handling |
+| **Special Ability** | `React` | Component-driven UIs, props, hooks, and state |
+| **Save System** | `Git` & `GitHub` | Version control, branching, and open-source collaboration |
+| **Command Center** | `VS Code` | Daily IDE for writing, debugging, and shipping code |
 
 </div>
 
-| Focus | What I'm working with |
-|:--|:--|
-| Web fundamentals | Semantic HTML, responsive CSS, and JavaScript |
-| UI development | React components, props, and state |
-| Workflow | Git, GitHub, and VS Code |
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:00F5A0,100:FFD700" alt="RGB Divider"/>
 
-## Featured projects
-
-These are the repositories pinned on my GitHub profile. The list syncs automatically every five minutes (best-effort).
-
-<!-- PINNED-PROJECTS:START -->
-_Pinned repositories will appear here after the first scheduled sync._
-<!-- PINNED-PROJECTS:END -->
+## `03` // `BATTLE_STATS & TROPHIES`
 
 <div align="center">
 
-<a href="https://github.com/OmarWaleedSigma?tab=repositories"><img src="https://img.shields.io/badge/See%20All%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="See all repositories"/></a>
-
-</div>
-
-## GitHub at a glance
-
-<div align="center">
-
-| Explore | Link |
-|:--|:--|
-| My profile | [github.com/OmarWaleedSigma](https://github.com/OmarWaleedSigma) |
-| My repositories | [Browse projects](https://github.com/OmarWaleedSigma?tab=repositories) |
-| My contribution activity | [View contributions](https://github.com/OmarWaleedSigma?tab=overview) |
-
-</div>
-
-## Contribution activity
-
-<div align="center">
+### 🏆 Achievement Case
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution graph"/>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-trophy.vercel.app/?username=OmarWaleedSigma&theme=matrix&no-frame=true&no-bg=true&margin-w=10&row=1"
+  />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=OmarWaleedSigma&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1"
+    alt="GitHub Trophies"
+  />
+</picture>
+
+<br/><br/>
+
+### 🔥 Streak & Activity Telemetry
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=OmarWaleedSigma&theme=dark&hide_border=true&background=07110D&ring=00F5A0&fire=00D9FF&currStreakLabel=00F5A0&sideLabels=D6E5DE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A9A92"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=OmarWaleedSigma&theme=default&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=OmarWaleedSigma&bg_color=07110D&color=00F5A0&line=00D9FF&point=FF0080&area=true&hide_border=true"
+  />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=OmarWaleedSigma&theme=github-light&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
+</picture>
+
+<br/><br/>
+
+### 🐍 Contribution Snake Boss
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/github-contribution-grid-snake-dark.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution snake animation"
+    width="100%"
+  />
 </picture>
 
 </div>
 
-## Thanks for stopping by
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFD700,50:FF0080,100:7B61FF" alt="RGB Divider"/>
 
-I'm always learning, building, and refining my craft. Feel free to explore my repositories and follow along.
+## `04` // `SKILL_TREE & QUEST_LOG`
 
 <div align="center">
 
-<a href="https://github.com/OmarWaleedSigma"><img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-0B1220?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Visit my GitHub profile"/></a>
+| Skill | Focus Area | Quest Progress |
+| :--- | :--- | :--- |
+| ⚛️ **React** | Components, hooks, state & reusable UI | `████████░░` **Leveling Up** |
+| 🧠 **JavaScript** | Async logic, APIs & problem-solving | `████████░░` **Grinding XP** |
+| 🎨 **UI / UX** | Responsive layouts & micro-interactions | `█████████░` **Polishing** |
+| 🧱 **Architecture** | Clean, scalable project structure | `███████░░░` **In Progress** |
+
+<br/>
+
+<a href="https://github.com/OmarWaleedSigma?tab=repositories">
+  <img src="https://img.shields.io/badge/ENTER%20THE%20ARMORY-EXPLORE%20ALL%20REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=05080F" alt="Explore All Repositories"/>
+</a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7B61FF,50:00D9FF,100:00F5A0" alt="RGB Divider"/>
+
+## `05` // `JOIN_PARTY`
+
+<div align="center">
+
+**Thanks for dropping by my GitHub Arena!**
+
+Explore my repositories, star anything you find cool, and follow along as I keep leveling up.
+
+<br/>
+
+<a href="https://github.com/OmarWaleedSigma">
+  <img src="https://img.shields.io/badge/FOLLOW%20PLAYER-OmarWaleedSigma-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="Follow OmarWaleedSigma"/>
+</a>
+<a href="https://github.com/OmarWaleedSigma?tab=repositories">
+  <img src="https://img.shields.io/badge/BROWSE-PROJECTS-0D1117?style=for-the-badge&logo=git&logoColor=00D9FF" alt="Browse Projects"/>
+</a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1220,50:0F766E,100:0B1220" alt="Emerald gradient footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:FF0080,20:FF4500,40:FFD700,60:00E676,80:00CFFF,100:7B61FF" alt="RGB Gaming Footer"/>
 
-<sub>Built with curiosity, consistency, and a love for the web.</sub>
+<sub>🎮 <b>GG WP</b> • Built with curiosity, consistency, and full RGB. 🌈</sub>
 
 </div>
