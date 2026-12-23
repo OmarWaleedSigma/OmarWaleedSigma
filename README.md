@@ -1,19 +1,19 @@
 <!--
-  OMAR WALEED — GITHUB PROFILE [GAMER EDITION]
+  OMAR WALEED — GITHUB PROFILE [ULTIMATE GAMER EDITION]
   Theme: Cyber Midnight × RGB Neon × Electric Cyan × Matrix Green
 -->
 
 <div align="center">
 
-<!-- HERO BANNER: ADAPTIVE DARK / LIGHT -->
+<!-- HERO BANNER: ADAPTIVE DARK / LIGHT (ANIMATED VENOM + TWINKLING) -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:05080F,35:0B2922,70:00D9FF,100:7B61FF&text=OMAR%20WALEED&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=58&animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:05080F,35:0B2922,70:00D9FF,100:7B61FF&text=OMAR%20WALEED&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=60&animation=twinkling"
   />
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:E6FFF5,45:CCF7EE,100:DDF2FF&text=OMAR%20WALEED&fontSize=56&fontColor=05080F&fontAlignY=36&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=58&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:E6FFF5,45:CCF7EE,100:DDF2FF&text=OMAR%20WALEED&fontSize=56&fontColor=05080F&fontAlignY=38&desc=PLAYER%20CLASS%3A%20FRONTEND%20DEVELOPER%20%7C%20JS%20%E2%80%A2%20REACT&descSize=17&descAlignY=60&animation=twinkling"
     alt="Omar Waleed — Frontend Developer"
   />
 </picture>
@@ -62,8 +62,9 @@
   <a href="#01--player_profilejson"><b>[ 01. PROFILE ]</b></a> &nbsp;•&nbsp;
   <a href="#02--equipped_loadout"><b>[ 02. LOADOUT ]</b></a> &nbsp;•&nbsp;
   <a href="#03--battle_stats--telemetry"><b>[ 03. TELEMETRY ]</b></a> &nbsp;•&nbsp;
-  <a href="#04--skill_tree--quest_log"><b>[ 04. SKILL TREE ]</b></a> &nbsp;•&nbsp;
-  <a href="#05--join_party"><b>[ 05. JOIN PARTY ]</b></a>
+  <a href="#04--arcade_boss_arena"><b>[ 04. ARCADE ARENA ]</b></a> &nbsp;•&nbsp;
+  <a href="#05--skill_tree--daily_loot"><b>[ 05. SKILL TREE ]</b></a> &nbsp;•&nbsp;
+  <a href="#06--join_party"><b>[ 06. JOIN PARTY ]</b></a>
 </sub>
 
 </div>
@@ -150,7 +151,7 @@
   </picture>
 </p>
 
-<br/><br/>
+<br/>
 
 ### 🔥 Streak & Contribution Graph
 
@@ -178,9 +179,27 @@
   />
 </picture>
 
-<br/><br/>
+</div>
 
-### 🐍 Contribution Snake Boss
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5A0,50:FFD700,100:FF0080" alt="RGB Divider"/>
+
+## `04` // `ARCADE_BOSS_ARENA`
+
+<div align="center">
+
+<!-- 8-BIT PIXEL ARCADE TYPING HEADER -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2400&pause=700&color=00F5A0&center=true&vCenter=true&width=750&height=42&lines=INSERT+COIN+TO+WATCH+CONTRIBUTION+GAMES...;STAGE+1%3A+CONTRIBUTION+SNAKE+BOSS;STAGE+2%3A+PAC-MAN+ARCADE+GRID!"
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2400&pause=700&color=007A55&center=true&vCenter=true&width=750&height=42&lines=INSERT+COIN+TO+WATCH+CONTRIBUTION+GAMES...;STAGE+1%3A+CONTRIBUTION+SNAKE+BOSS;STAGE+2%3A+PAC-MAN+ARCADE+GRID!"
+    alt="Arcade Boss Arena"
+  />
+</picture>
+
+### 🐍 Stage 1: Contribution Snake Boss
 
 <picture>
   <source
@@ -194,11 +213,27 @@
   />
 </picture>
 
+<br/><br/>
+
+### 🟡 Stage 2: Pac-Man Contribution Arcade
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/pacman-contribution-graph-dark.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/pacman-contribution-graph.svg"
+    alt="Pac-Man contribution graph animation"
+    width="100%"
+  />
+</picture>
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFD700,50:FF0080,100:7B61FF" alt="RGB Divider"/>
 
-## `04` // `SKILL_TREE & QUEST_LOG`
+## `05` // `SKILL_TREE & DAILY_LOOT`
 
 <div align="center">
 
@@ -215,11 +250,21 @@
   <img src="https://img.shields.io/badge/ENTER%20THE%20ARMORY-EXPLORE%20ALL%20REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=05080F" alt="Explore All Repositories"/>
 </a>
 
+<br/><br/>
+
+### 🎲 Random Dev Quote & Terminal Joke
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+
+<br/><br/>
+
+<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="Dev Joke"/>
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7B61FF,50:00D9FF,100:00F5A0" alt="RGB Divider"/>
 
-## `05` // `JOIN_PARTY`
+## `06` // `JOIN_PARTY`
 
 <div align="center">
 
