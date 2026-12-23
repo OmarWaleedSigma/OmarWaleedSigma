@@ -109,26 +109,36 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:00F5A0,100:FFD700" alt="RGB Divider"/>
 
-## `03` // `BATTLE_STATS & TROPHIES`
+## `03` // `BATTLE_STATS & TELEMETRY`
 
 <div align="center">
 
-### 🏆 Achievement Case
+### ⚡ Combat Telemetry & Top Languages
 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-profile-trophy.vercel.app/?username=OmarWaleedSigma&theme=matrix&no-frame=true&no-bg=true&margin-w=10&row=1"
+    srcset="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&bg_color=07110D&title_color=00F5A0&icon_color=00D9FF&text_color=D6E5DE&ring_color=FF0080"
   />
   <img
-    src="https://github-profile-trophy.vercel.app/?username=OmarWaleedSigma&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1"
-    alt="GitHub Trophies"
+    src="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&theme=default"
+    alt="GitHub Stats"
+  />
+</picture>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&bg_color=07110D&title_color=00F5A0&text_color=D6E5DE"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&theme=default"
+    alt="Top Languages"
   />
 </picture>
 
 <br/><br/>
 
-### 🔥 Streak & Activity Telemetry
+### 🔥 Streak & Contribution Graph
 
 <picture>
   <source
@@ -146,11 +156,11 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=OmarWaleedSigma&bg_color=07110D&color=00F5A0&line=00D9FF&point=FF0080&area=true&hide_border=true"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OmarWaleedSigma&theme=github_dark"
   />
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=OmarWaleedSigma&theme=github-light&hide_border=true"
-    alt="GitHub Activity Graph"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OmarWaleedSigma&theme=default"
+    alt="GitHub Profile Summary"
   />
 </picture>
 
