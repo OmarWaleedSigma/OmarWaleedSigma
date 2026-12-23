@@ -241,7 +241,7 @@
       srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph-dark.svg"
     />
     <img
-      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph.svg"
+      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph-dark.svg"
       alt="Breakout contribution graph animation"
       width="100%"
     />
