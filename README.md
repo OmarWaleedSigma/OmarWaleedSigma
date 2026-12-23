@@ -75,12 +75,13 @@
 
   <br/>
 
-  - 🕹️ **Main Campaign:** Transforming ideas into clean, responsive, and interactive web interfaces.
-  - ⚛️ **Skill Tree Focus:** Mastering React components, state management, and reusable UI architecture.
-  - 🎨 **Visual Polish:** Crafting smooth layouts, crisp dark/light aesthetics, and intuitive UX.
-  - 🧠 **Boss Fights:** Sharpening JavaScript logic, API integration, and clean code structure.
+- 🕹️ **Main Campaign:** Transforming ideas into clean, responsive, and interactive web interfaces.
+- ⚛️ **Skill Tree Focus:** Mastering React components, state management, and reusable UI architecture.
+- 🎨 **Visual Polish:** Crafting smooth layouts, crisp dark/light aesthetics, and intuitive UX.
+- 🧠 **Boss Fights:** Sharpening JavaScript logic, API integration, and clean code structure.
 
-  > *"The best way to level up as a developer is to ship something real, inspect what broke, and rebuild it better."*
+> _"The best way to level up as a developer is to ship something real, inspect what broke, and rebuild it better."_
+
 </details>
 
 <br/>
@@ -101,13 +102,13 @@
 
 <br/><br/>
 
-| Slot | Gear | Role in the Arena |
-| :--- | :--- | :--- |
-| **Primary** | `HTML5` & `CSS3` | Semantic structure, responsive grids, and clean styling |
-| **Main Weapon** | `JavaScript` | Core logic, DOM interactivity, and API handling |
-| **Special Ability** | `React` | Component-driven UIs, props, hooks, and state |
-| **Save System** | `Git` & `GitHub` | Version control, branching, and open-source collaboration |
-| **Command Center** | `VS Code` | Daily IDE for writing, debugging, and shipping code |
+| Slot                | Gear             | Role in the Arena                                         |
+| :------------------ | :--------------- | :-------------------------------------------------------- |
+| **Primary**         | `HTML5` & `CSS3` | Semantic structure, responsive grids, and clean styling   |
+| **Main Weapon**     | `JavaScript`     | Core logic, DOM interactivity, and API handling           |
+| **Special Ability** | `React`          | Component-driven UIs, props, hooks, and state             |
+| **Save System**     | `Git` & `GitHub` | Version control, branching, and open-source collaboration |
+| **Command Center**  | `VS Code`        | Daily IDE for writing, debugging, and shipping code       |
 
 </div>
 
@@ -212,7 +213,6 @@
 
 <br/><br/>
 
-
 ## `05` // `SKILL_TREE & DAILY_LOOT`
 
 <div align="center">
@@ -235,7 +235,7 @@
 
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
 
-  <br/><br/>
+<br/><br/>
 
   <img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="Dev Joke"/>
 </details>
