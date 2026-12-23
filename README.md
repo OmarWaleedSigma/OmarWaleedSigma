@@ -56,6 +56,16 @@
 
 <sub>🎮 <b>Spawn. Build. Debug. Respawn stronger.</b></sub>
 
+<br/><br/>
+
+<sub>
+  <a href="#01--player_profilejson"><b>[ 01. PROFILE ]</b></a> &nbsp;•&nbsp;
+  <a href="#02--equipped_loadout"><b>[ 02. LOADOUT ]</b></a> &nbsp;•&nbsp;
+  <a href="#03--battle_stats--telemetry"><b>[ 03. TELEMETRY ]</b></a> &nbsp;•&nbsp;
+  <a href="#04--skill_tree--quest_log"><b>[ 04. SKILL TREE ]</b></a> &nbsp;•&nbsp;
+  <a href="#05--join_party"><b>[ 05. JOIN PARTY ]</b></a>
+</sub>
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5A0,50:00D9FF,100:FF0080" alt="RGB Divider"/>
@@ -115,26 +125,30 @@
 
 ### ⚡ Combat Telemetry & Top Languages
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&bg_color=07110D&title_color=00F5A0&icon_color=00D9FF&text_color=D6E5DE&ring_color=FF0080"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&theme=default"
-    alt="GitHub Stats"
-  />
-</picture>
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&bg_color=07110D&title_color=00F5A0&text_color=D6E5DE"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&theme=default"
-    alt="Top Languages"
-  />
-</picture>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&bg_color=07110D&title_color=00F5A0&icon_color=00D9FF&text_color=D6E5DE&ring_color=FF0080"
+    />
+    <img
+      height="170"
+      src="https://github-readme-stats.vercel.app/api?username=OmarWaleedSigma&show_icons=true&hide_border=true&theme=default"
+      alt="GitHub Stats"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&bg_color=07110D&title_color=00F5A0&text_color=D6E5DE"
+    />
+    <img
+      height="170"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarWaleedSigma&layout=compact&hide_border=true&theme=default"
+      alt="Top Languages"
+    />
+  </picture>
+</p>
 
 <br/><br/>
 
@@ -188,12 +202,12 @@
 
 <div align="center">
 
-| Skill | Focus Area | Quest Progress |
-| :--- | :--- | :--- |
-| ⚛️ **React** | Components, hooks, state & reusable UI | `████████░░` **Leveling Up** |
-| 🧠 **JavaScript** | Async logic, APIs & problem-solving | `████████░░` **Grinding XP** |
-| 🎨 **UI / UX** | Responsive layouts & micro-interactions | `█████████░` **Polishing** |
-| 🧱 **Architecture** | Clean, scalable project structure | `███████░░░` **In Progress** |
+| Skill | Focus Area | XP Bar | Status |
+| :--- | :--- | :--- | :--- |
+| ⚛️ **React** | Components, hooks, state & reusable UI | `████████░░` | **Leveling Up** |
+| 🧠 **JavaScript** | Async logic, APIs & problem-solving | `████████░░` | **Grinding XP** |
+| 🎨 **UI / UX** | Responsive layouts & micro-interactions | `█████████░` | **Polishing** |
+| 🧱 **Architecture** | Clean, scalable project structure | `███████░░░` | **In Progress** |
 
 <br/>
 
