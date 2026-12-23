@@ -191,12 +191,12 @@
     srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+4-GAME+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+STAGE+2%3A+PAC-MAN;STAGE+3%3A+BREAKOUT+%7C+STAGE+4%3A+TETRIS!"
   />
   <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+4-GAME+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+STAGE+2%3A+PAC-MAN;STAGE+3%3A+BREAKOUT+%7C+STAGE+4%3A+TETRIS!"
-    alt="4-Game Contribution Arcade"
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+"
+    alt="Contribution Arcade"
   />
 </picture>
 
-### 🐍 Stage 1: Contribution Snake Boss
+### 🐍 Contribution Snake Boss
 
 <picture>
   <source
@@ -212,63 +212,6 @@
 
 <br/><br/>
 
-### 🟡 Stage 2: Pac-Man Contribution Arcade
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/pacman-contribution-graph-dark.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/pacman-contribution-graph.svg"
-    alt="Pac-Man contribution graph animation"
-    width="100%"
-  />
-</picture>
-
-<br/><br/>
-
-<details>
-  <summary><b>🎮 Unlock Bonus Stages: Stage 3 (Breakout) &amp; Stage 4 (Tetris)</b></summary>
-
-  <br/>
-
-  ### 🧱 Stage 3: Breakout Contribution Arcade
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph-dark.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/breakout-contribution-graph-dark.svg"
-      alt="Breakout contribution graph animation"
-      width="100%"
-    />
-  </picture>
-
-  <br/><br/>
-
-  ### 🟦 Stage 4: Tetris Contribution Arcade
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/tetris-contribution-graph-dark.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/OmarWaleedSigma/OmarWaleedSigma/pacman-output/tetris-contribution-graph.svg"
-      alt="Tetris contribution graph animation"
-      width="100%"
-    />
-  </picture>
-</details>
-
-</div>
-
-<br/>
-
-<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `05` // `SKILL_TREE & DAILY_LOOT`
 
