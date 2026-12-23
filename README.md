@@ -51,7 +51,7 @@
   <a href="#01--player_profile"><b>[ 01. PROFILE ]</b></a> &nbsp;•&nbsp;
   <a href="#02--equipped_loadout"><b>[ 02. LOADOUT ]</b></a> &nbsp;•&nbsp;
   <a href="#03--battle_stats--telemetry"><b>[ 03. TELEMETRY ]</b></a> &nbsp;•&nbsp;
-  <a href="#04--arcade_boss_arena"><b>[ 04. 4-GAME ARCADE ]</b></a> &nbsp;•&nbsp;
+  <a href="#04--contribution_snake_arena"><b>[ 04. SNAKE ARENA ]</b></a> &nbsp;•&nbsp;
   <a href="#05--skill_tree--daily_loot"><b>[ 05. SKILL TREE ]</b></a> &nbsp;•&nbsp;
   <a href="#06--join_party"><b>[ 06. JOIN PARTY ]</b></a>
 </sub>
@@ -181,7 +181,7 @@
 
 <img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
-## `04` // `ARCADE_BOSS_ARENA`
+## `04` // `CONTRIBUTION_SNAKE_ARENA`
 
 <div align="center">
 
@@ -189,15 +189,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+4-GAME+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+STAGE+2%3A+PAC-MAN;STAGE+3%3A+BREAKOUT+%7C+STAGE+4%3A+TETRIS!"
+    srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=00F5A0&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+CONTRIBUTION+SNAKE+ARENA!;PICK+ANY+YEAR+SINCE+ACCOUNT+CREATION!"
   />
   <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+CONTRIBUTION+ARCADE!;STAGE+1%3A+SNAKE+%7C+"
-    alt="Contribution Arcade"
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=700&color=007A55&center=true&vCenter=true&width=780&height=42&lines=INSERT+COIN%3A+CONTRIBUTION+SNAKE+ARENA!;PICK+ANY+YEAR+SINCE+ACCOUNT+CREATION!"
+    alt="Contribution Snake Arena"
   />
 </picture>
 
-### 🐍 Contribution Snake Boss
+### 🐍 Last 12 Months — Live Snake
 
 <picture>
   <source
@@ -212,6 +212,22 @@
 </picture>
 
 <br/><br/>
+
+### 📅 Choose a Year (Since Account Creation)
+
+<sub>Click any year below to watch the snake play through that year's contributions.</sub>
+
+<br/><br/>
+
+<!-- YEARLY-SNAKES:START -->
+<p align="center">⏳ Yearly contribution snakes will populate automatically after the next workflow run.</p>
+<!-- YEARLY-SNAKES:END -->
+
+</div>
+
+<br/>
+
+<img width="100%" src="./assets/rgb-divider.svg" alt="Animated RGB Divider"/>
 
 ## `05` // `SKILL_TREE & DAILY_LOOT`
 
